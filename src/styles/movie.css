@@ -1,0 +1,117 @@
+/* Movie Card Styles */
+.movie-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15) !important;
+}
+
+.movie-card .card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.movie-card .rating-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+}
+
+/* Movie Details Page Styles */
+.movie-backdrop {
+  position: relative;
+  overflow: hidden;
+}
+
+.movie-backdrop::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7));
+}
+
+.cast-card {
+  transition: transform 0.2s;
+}
+
+.cast-card:hover {
+  transform: translateY(-3px);
+}
+
+.rating-stars {
+  color: #ffc107;
+  font-size: 1.25rem;
+}
+
+.rating-stars.interactive {
+  cursor: pointer;
+}
+
+.rating-stars .star {
+  transition: transform 0.1s;
+}
+
+.rating-stars .star:hover {
+  transform: scale(1.2);
+}
+
+/* Reviews Section */
+.review-card {
+  border-left: 4px solid #007bff;
+  margin-bottom: 1rem;
+}
+
+.review-card .review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.review-card .review-actions {
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.review-card:hover .review-actions {
+  opacity: 1;
+}
+
+/* Similar Movies Grid */
+.similar-movies {
+  overflow-x: auto;
+  padding: 1rem 0;
+}
+
+.similar-movies .row {
+  flex-wrap: nowrap;
+}
+
+.similar-movies .col-md-3 {
+  min-width: 200px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .movie-backdrop {
+    height: 300px !important;
+  }
+  
+  .movie-backdrop h1 {
+    font-size: 2rem !important;
+  }
+  
+  .cast-section .row {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+  
+  .cast-section .col-md-4 {
+    min-width: 150px;
+  }
+}
